@@ -1,0 +1,52 @@
+{
+  "borrows": [
+    {
+      "id": 1,
+      "title": "Harry Potter và Hòn Đá Phù Thủy",
+      "borrower": "Nguyễn Văn ABC",
+      "borrowDate": "2024-04-08",
+      "returnDate": "2024-04-17",
+      "status": "returned"
+    },
+    {
+      "id": 2,
+      "title": "Vợ nhặt",
+      "borrower": "Nam Cao",
+      "borrowDate": "2024-04-10",
+      "returnDate": "2024-04-17",
+      "status": "returned"
+    },
+    {
+      "id": 3,
+      "title": "Dế mèn phiêu lưu ký",
+      "borrower": "Tô Hoài",
+      "borrowDate": "2024-04-12",
+      "returnDate": "2024-04-19",
+      "status": "returned"
+    },
+    {
+      "title": "Cô bé quàng khăn đỏ",
+      "borrower": "Công Minh",
+      "borrowDate": "2025-09-25",
+      "returnDate": "2025-09-27",
+      "status": "pending",
+      "id": 4
+    },
+    {
+      "title": "Tikitaka",
+      "borrower": "Dũy Khang",
+      "borrowDate": "2025-09-10",
+      "returnDate": "2025-09-25",
+      "status": "pending",
+      "id": 5
+    },
+    {
+      "title": "Sói và cừu",
+      "borrower": "Hà Phương",
+      "borrowDate": "2025-09-25",
+      "returnDate": "2025-10-05",
+      "status": "pending",
+      "id": 6
+    }
+  ]
+}
